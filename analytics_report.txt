@@ -1,0 +1,33 @@
+SMARTTICKET+ SYSTEM ANALYTICS REPORT
+Generated on: 2026-03-05 02:47:26
+==================================================
+
+TICKET STATISTICS:
+----------------------------------------
+Total Tickets Booked    : 4
+Confirmed Tickets       : 4
+Cancelled Tickets       : 0
+Cancellation Rate       : 0.0%
+
+SERVICE POPULARITY:
+----------------------------------------
+Most Popular Service    : Air Blue (2 bookings)
+
+Detailed Breakdown:
+  Air Blue            :   2 bookings (50.0%)
+  Daewoo              :   2 bookings (50.0%)
+
+CUSTOMER FEEDBACK ANALYTICS:
+----------------------------------------
+Total Feedback Surveys  : 3
+
+Average Ratings (out of 5):
+  Ease of Booking     : 4.67/5.00
+  Clarity of Info     : 4.00/5.00
+  Payment Process     : 4.67/5.00
+  Support Service     : 2.67/5.00
+  Overall Experience  : 3.33/5.00
+
+  OVERALL AVERAGE     : 3.87/5.00
+
+Performance Indicator: AVERAGE
